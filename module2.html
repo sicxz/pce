@@ -4,23 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Module 2: Prompting Craft — AI for Professional Work</title>
+  <meta name="description" content="Turn vague AI requests into production-ready prompts using role framing, constraints, and iterative refinement. Build a reusable personal prompt library. Week 2.">
+  <meta property="og:title" content="Module 2: Prompting Craft — AI for Professional Work">
+  <meta property="og:description" content="Turn vague AI requests into production-ready prompts using role framing, constraints, and iterative refinement.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="assets/ewu-eagle.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="course-page">
 
+<a href="#main" class="skip-link">Skip to main content</a>
+
 <nav class="top-nav">
   <div class="top-nav-inner">
     <a href="index.html" class="brand">
-      <img src="assets/ewu-eagle-black-red.png" alt="EWU Professional and Continuing Education" class="brand-mark">
+      <img src="assets/ewu-eagle-black-red.png" alt="EWU Professional and Continuing Education" class="brand-mark" width="480" height="480">
       <span class="brand-lockup-text">
         <span class="brand-lockup-top">Professional &amp; Continuing Education</span>
         <span class="brand-lockup-bottom">Eastern Washington University</span>
       </span>
     </a>
     <div class="nav-links">
+      <a href="index.html">Course Home</a>
       <a href="module0.html">Pre-Flight</a>
       <a href="module1.html">Module 1</a>
-      <a href="module2.html" class="active">Module 2</a>
+      <a href="module2.html" class="active" aria-current="page">Module 2</a>
       <a href="module3.html">Module 3</a>
       <a href="module4.html">Module 4</a>
       <a href="module5.html">Module 5</a>
@@ -28,7 +36,7 @@
   </div>
 </nav>
 
-<div class="page">
+<main id="main" class="page">
 
   <div class="module-hero">
     <div class="module-tag">Module 2 · Week 2</div>
@@ -38,6 +46,13 @@
       <span><strong>Time:</strong> 4–5 hours</span>
       <span><strong>Format:</strong> ~40 min screencasts + 3–4 hrs hands-on</span>
     </div>
+  </div>
+
+  <div class="week-summary">
+    <div class="week-summary-item"><span class="week-summary-label">Time</span><span class="week-summary-value">4–5 hours</span></div>
+    <div class="week-summary-item"><span class="week-summary-label">Tools</span><span class="week-summary-value">Your chosen AI platform from Week 1</span></div>
+    <div class="week-summary-item"><span class="week-summary-label">Deliverable</span><span class="week-summary-value">Personal Prompt Library (5–7 prompts)</span></div>
+    <div class="week-summary-item"><span class="week-summary-label">First action</span><span class="week-summary-value">Take a weak prompt and run 3 iterations on it</span></div>
   </div>
 
   <p>Last week you generated outputs and built your evaluation instincts. This week you'll learn <strong>why</strong> some prompts produce great results and others don't — and how to systematically close that gap. By the end of this module, you'll have a personal library of refined, reusable prompts for your actual work.</p>
@@ -82,7 +97,7 @@
   </div>
 
   <div class="reading-accordion" id="r-2-1">
-  <button class="reading-accordion-trigger" onclick="this.parentElement.classList.toggle('open')">
+  <button class="reading-accordion-trigger" aria-expanded="false" onclick="var open=this.parentElement.classList.toggle('open');this.setAttribute('aria-expanded',open)">
     <div class="reading-icon">📖</div>
     <div class="reading-info">
       <div class="r-title">R-2.1: The Craft of Professional Prompting</div>
@@ -393,12 +408,17 @@
     <p style="font-size: 0.92rem; color: var(--gray-600); margin-top: 0.75rem;">Bring your Personal Prompt Library and your Interview Me conversation. Both feed directly into your Module 3 workflow build.</p>
   </div>
 
-</div>
+  <nav class="module-nav" aria-label="Module navigation">
+    <a href="module1.html">← Module 1: Create First, Evaluate Second</a>
+    <a href="module3.html">Module 3: Build Your Workflow →</a>
+  </nav>
+
+</main>
 
 <footer class="site-footer">
   <div class="site-footer-inner">
     <div class="site-footer-brand">
-      <img src="assets/ewu-horizontal-logo.png" alt="Eastern Washington University" class="site-footer-logo">
+      <img src="assets/ewu-horizontal-logo.png" alt="Eastern Washington University" class="site-footer-logo" width="952" height="356" loading="lazy">
       <div>
         <div class="site-footer-pce-mark">
           <span class="site-footer-pce-badge">PCE</span>

@@ -1,8 +1,15 @@
 /* AI for Professional Work — Course Prototype Styles */
-/* Charcoal & Electric Blue palette */
+/* Active design system: EWU course redesign (body.landing-page / body.course-page) */
+/* Legacy charcoal/blue base rules retained below for non-scoped fallback only */
+/* NOTE: DM Sans, Fraunces, JetBrains Mono imports removed — all pages use Open Sans via EWU redesign overrides */
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* ============================================================
+   LEGACY BASE STYLES — original charcoal/blue system
+   Mostly overridden by the EWU course redesign block below.
+   Safe to keep; do not delete without full regression check.
+   ============================================================ */
 
 :root {
   --charcoal: #27272a;
@@ -856,6 +863,9 @@ em { font-style: italic; }
   .module-hero .meta { flex-direction: column; gap: 0.3rem; }
 }
 
+/* ============================================================
+   EWU STYLE TILE — used only by style-tile.html, not learner-facing
+   ============================================================ */
 /* ---- EWU STYLE TILE ---- */
 .ewu-approval-page {
   --ewu-red: #b7142e;
@@ -1442,6 +1452,11 @@ em { font-style: italic; }
   }
 }
 
+/* ============================================================
+   EWU COURSE REDESIGN — ACTIVE SYSTEM
+   Scoped to body.landing-page and body.course-page.
+   Overrides the legacy base styles above.
+   ============================================================ */
 /* ---- EWU COURSE REDESIGN ---- */
 body.landing-page,
 body.course-page {
@@ -1842,14 +1857,14 @@ body.course-page strong {
 }
 
 .landing-page .arc-visual {
-  justify-content: flex-start;
-  flex-wrap: wrap;
-  gap: 0.85rem;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+  align-items: start;
+  gap: 0 0.75rem;
   margin-top: 1.25rem;
 }
 
 .landing-page .arc-phase {
-  min-width: 180px;
   padding: 0.95rem 1rem;
   border-top: 6px solid var(--ewu-blue);
   border-radius: 0;
@@ -1875,6 +1890,26 @@ body.course-page strong {
 .landing-page .arc-arrow {
   color: var(--ewu-blue);
   font-size: 1.15rem;
+  padding-top: 1.1rem;
+  text-align: center;
+}
+
+/* At medium widths: 2-column grid, arrows hidden */
+@media (max-width: 900px) {
+  .landing-page .arc-visual {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+  .landing-page .arc-arrow {
+    display: none;
+  }
+}
+
+/* At small widths: single column */
+@media (max-width: 540px) {
+  .landing-page .arc-visual {
+    grid-template-columns: 1fr;
+  }
 }
 
 .landing-page .module-grid {
@@ -2688,5 +2723,223 @@ body.course-page strong {
   .landing-page .site-footer-brand,
   .course-page .site-footer-brand {
     flex-direction: column;
+  }
+}
+
+/* ============================================================
+   ACCESSIBILITY AND UX ENHANCEMENTS
+   ============================================================ */
+
+/* ---- SKIP LINK ---- */
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 0;
+  z-index: 9999;
+  padding: 0.6rem 1.2rem;
+  background: var(--ewu-blue, #1f4f82);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* ---- FOCUS VISIBLE ---- */
+:focus-visible {
+  outline: 2px solid var(--ewu-blue, #1f4f82);
+  outline-offset: 3px;
+}
+.landing-page .hero-button:focus-visible,
+.course-page .hero-button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+/* ---- REDUCED MOTION ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ============================================================
+   VISUAL POLISH
+   ============================================================ */
+
+/* ---- OVERVIEW CARD HOVER ---- */
+.landing-page .overview-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.landing-page .overview-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ewu-shadow-lg, 0 28px 62px rgba(51,51,51,0.14));
+}
+
+/* ---- CARD TIME VISUAL WEIGHT ---- */
+.landing-page .module-card .card-time {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.25rem 0.6rem;
+  border-left: 3px solid var(--ewu-blue, #1f4f82);
+  background: var(--ewu-blue-soft, #edf3f9);
+  color: var(--ewu-blue-deep, #163b60);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ---- SUPPORT CARD HIGHLIGHT — DARK TREATMENT ---- */
+.landing-page .support-card-highlight {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(125deg, rgba(17, 44, 72, 0.98), rgba(31, 79, 130, 0.92)),
+    radial-gradient(circle at top right, rgba(183, 20, 46, 0.1), transparent 22%);
+  border-top-color: var(--ewu-red, #b7142e);
+}
+.landing-page .support-card-highlight .section-eyebrow {
+  color: rgba(255, 255, 255, 0.7);
+}
+.landing-page .support-card-highlight h3 {
+  color: #ffffff;
+}
+.landing-page .support-card-highlight p {
+  color: rgba(255, 255, 255, 0.82);
+}
+.landing-page .support-card-highlight strong {
+  color: #ffffff;
+}
+
+/* ---- FOOTER LINK HOVER ---- */
+.landing-page .site-footer-links a,
+.course-page .site-footer-links a {
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+  text-decoration: none;
+  text-underline-offset: 0.18em;
+}
+.landing-page .site-footer-links a:hover,
+.course-page .site-footer-links a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--ewu-red, #b7142e);
+  color: var(--ewu-charcoal, #333333);
+}
+
+/* ============================================================
+   MODULE NAVIGATION (PREV/NEXT + BACK TO TOP)
+   ============================================================ */
+
+.module-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 2.5rem 0 0;
+  padding: 1.25rem 0;
+  border-top: 2px solid var(--ewu-line, #d9d9d9);
+}
+.module-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--ewu-blue-line, #c8d6e7);
+  background: var(--ewu-blue-soft, #edf3f9);
+  color: var(--ewu-blue, #1f4f82);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.module-nav a:hover {
+  background: var(--ewu-blue, #1f4f82);
+  border-color: var(--ewu-blue, #1f4f82);
+  color: #ffffff;
+}
+.module-nav .module-nav-back-top {
+  font-size: 0.78rem;
+  color: var(--ewu-ink, #515151);
+  background: transparent;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+  padding: 0.55rem 0;
+}
+.module-nav .module-nav-back-top:hover {
+  color: var(--ewu-blue, #1f4f82);
+}
+
+/* ---- WEEK SUMMARY BOX ---- */
+.week-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.85rem;
+  margin: 1.5rem 0 2rem;
+}
+.week-summary-item {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ewu-line, #d9d9d9);
+  border-top: 4px solid var(--ewu-blue, #1f4f82);
+  background: var(--ewu-paper, #ffffff);
+}
+.week-summary-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ewu-blue, #1f4f82);
+  margin-bottom: 0.3rem;
+}
+.week-summary-value {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ewu-charcoal, #333333);
+  line-height: 1.4;
+}
+
+/* ============================================================
+   MOBILE NAV ENHANCEMENTS
+   ============================================================ */
+
+@media (max-width: 768px) {
+  .landing-page .nav-links,
+  .course-page .nav-links {
+    position: relative;
+  }
+  .landing-page .nav-links::after,
+  .course-page .nav-links::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 32px;
+    background: linear-gradient(to right, transparent, rgba(248,251,255,0.95));
+    pointer-events: none;
+  }
+  .landing-page .nav-links a,
+  .course-page .nav-links a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 0.55rem;
+  }
+  .module-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .module-nav a {
+    justify-content: center;
+  }
+  .week-summary {
+    grid-template-columns: 1fr 1fr;
   }
 }
