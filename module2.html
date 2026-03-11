@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 2: Prompting Craft — AI for Professional Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="course-page">
+
+<nav class="top-nav">
+  <div class="top-nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/ewu-eagle-black-red.png" alt="EWU Professional and Continuing Education" class="brand-mark">
+      <span class="brand-lockup-text">
+        <span class="brand-lockup-top">Professional &amp; Continuing Education</span>
+        <span class="brand-lockup-bottom">Eastern Washington University</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="module0.html">Pre-Flight</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html" class="active">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="module4.html">Module 4</a>
+      <a href="module5.html">Module 5</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page">
+
+  <div class="module-hero">
+    <div class="module-tag">Module 2 · Week 2</div>
+    <h1>Prompting Craft</h1>
+    <div class="subtitle">From Vague Requests to Production Prompts</div>
+    <div class="meta">
+      <span><strong>Time:</strong> 4–5 hours</span>
+      <span><strong>Format:</strong> ~40 min screencasts + 3–4 hrs hands-on</span>
+    </div>
+  </div>
+
+  <p>Last week you generated outputs and built your evaluation instincts. This week you'll learn <strong>why</strong> some prompts produce great results and others don't — and how to systematically close that gap. By the end of this module, you'll have a personal library of refined, reusable prompts for your actual work.</p>
+  <p>You'll also learn two techniques that change how you interact with AI entirely: <strong>role-based prompting</strong> and the <strong>"Interview Me" technique</strong>.</p>
+
+  <div class="outcomes">
+    <h3>What You'll Be Able to Do After This Module</h3>
+    <ul>
+      <li>Turn a vague first attempt into a production-ready prompt in 3–4 iterations</li>
+      <li>Use role-based prompting to get multiple expert perspectives on any problem</li>
+      <li>Apply the "Interview Me" technique to clarify what you need before prompting</li>
+      <li>Diagnose why a prompt isn't working and fix it systematically</li>
+      <li>Manage context when switching between AI tools mid-task</li>
+      <li>Build a reusable Personal Prompt Library with 8+ refined prompts</li>
+    </ul>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2.1 -->
+  <h2 class="section-title"><span class="section-num">Section 2.1</span>Prompting as Intent Translation</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">Prompting Is Not Commanding</div>
+      <div class="sc-meta">8 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>A prompt is not a command. It's a description of what you want, why you want it, and what good looks like. The better you describe your intent, the better the output. When AI gives you something useless, it's almost always because your description was incomplete — not because the AI is broken.</p>
+
+  <div class="callout key-concept">
+    <div class="callout-label">The Iteration Cycle</div>
+    <p>Every good prompt starts rough and gets better:</p>
+    <p><strong>Generate</strong> → Get something — anything. Don't aim for perfection.<br>
+    <strong>Analyze</strong> → Where did this miss your intent? What's wrong, specifically?<br>
+    <strong>Refine</strong> → Add specificity. Clarify context. Specify format.<br>
+    <strong>Repeat</strong> → Iterate until the output is usable. Usually takes 2–4 cycles.</p>
+    <p>The mindset shift: From "AI doesn't understand me" to <strong>"I haven't described my need clearly enough yet."</strong></p>
+  </div>
+
+  <div class="reading-accordion" id="r-2-1">
+  <button class="reading-accordion-trigger" onclick="this.parentElement.classList.toggle('open')">
+    <div class="reading-icon">📖</div>
+    <div class="reading-info">
+      <div class="r-title">R-2.1: The Craft of Professional Prompting</div>
+      <div class="r-meta">Read time: ~7 minutes</div>
+    </div>
+    <div class="expand-icon">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+  </button>
+  <div class="reading-accordion-body">
+    <div class="reading-section-title">Why This Matters at Work</div>
+<p>In Module 1, you saw that the same prompt sent to four different models produced four different results. But here’s what you may not have noticed: the quality gap between models was smaller than the quality gap between a vague prompt and a well-structured one. A mediocre prompt sent to the best model will underperform a great prompt sent to any model.</p>
+<p>Prompting isn’t typing instructions into a search bar. It’s a professional communication skill — closer to writing a good creative brief or giving effective delegation instructions to a smart but context-free new hire.</p>
+<div class="reading-section-title">The Core Concept</div>
+<div class="reading-section-title">The Anatomy of an Effective Prompt</div>
+<p>Every strong prompt contains some combination of six elements. You don’t need all six every time, but knowing the full toolkit lets you diagnose why a prompt isn’t working. For the tactical details of each technique, see your Prompting Quick Guide [see Prompting Quick Guide].</p>
+<p>Role: Who should the AI be? “You are an experienced contract attorney” focuses the response differently than no role at all.</p>
+<p>Task: What specifically needs to happen? The more precise, the better. “Review this contract” vs. “Flag non-standard clauses and explain each in plain language for client communication.”</p>
+<p>Context: Background the AI needs to do the task well. Audience, constraints, prior decisions, relevant history.</p>
+<p>Format: What should the output look like? Email, bullet points, executive summary, table, script.</p>
+<p>Tone: Professional, casual, urgent, empathetic, authoritative. AI defaults to generic if you don’t specify.</p>
+<p>Constraints: Word limits, things to avoid, mandatory inclusions, compliance requirements.</p>
+<div class="reading-section-title">Role-Based Prompting</div>
+<p>The single most powerful prompting pattern for professionals is role assignment. When you tell the AI to adopt a specific professional role, it activates a different set of patterns, vocabulary, and priorities. “You are a financial analyst preparing a board presentation” will produce fundamentally different output than the same question with no role assigned.</p>
+<p>The key insight is that your role assignment should match the expertise you need for the output, not necessarily your own job title. A marketing director writing a technical specification might assign the AI the role of a senior technical writer. An attorney drafting a client newsletter might assign the role of an experienced legal journalist.</p>
+<div class="reading-section-title">Meta-Prompting: Let AI Interview You</div>
+<p>Sometimes the best prompt isn’t a prompt at all — it’s an invitation for AI to ask you the right questions. This technique, called meta-prompting, flips the typical interaction. Instead of you trying to anticipate everything the AI needs to know, you ask the AI to interview you.</p>
+<p>Try this: “I need to [describe your task]. Before you start, interview me. Ask me the questions you’d need answered to produce excellent output. Ask them one at a time.”</p>
+<p>This works because AI often knows what context it needs better than you know what context to provide. You’ll use this technique extensively in Module 3 when you build your workflow, where it’s called the “Interview Me” technique.</p>
+<div class="reading-section-title">Domain Patterns</div>
+<p>Different professional domains have recurring prompt patterns. An attorney’s production prompts look different from a teacher’s or a marketing director’s — not because the underlying structure changes, but because the role, context, and format elements shift.</p>
+<p>The vague request “Help me with this contract” becomes a production prompt when you add: the specific contract type, what you’re looking for (risk, non-standard clauses, missing protections), the audience for the output (client communication vs. internal memo), and the format (flagged items with plain-language explanations). The same transformation applies to every domain: identify what’s vague, add specificity through the six elements, and watch the output quality jump.</p>
+<p>You’ll build a Personal Prompt Library of these production-ready prompts throughout this module — a reusable asset you take with you after the course.</p>
+<div class="reading-section-title">Quick Reference</div>
+<div class="reading-quick-ref">
+<p>The Prompt Upgrade Pattern:</p>
+<p>Start with your natural request (the “vague request”)</p>
+<p>Add a role (“You are a...”)</p>
+<p>Specify the real task (not “help me” but exactly what needs to happen)</p>
+<p>Include context (audience, constraints, background)</p>
+<p>Define format and tone (what should the output look like?)</p>
+<p>When stuck, use meta-prompting (“Interview me before you start”)</p>
+</div>
+<div class="reading-section-title">Bridge to Activity</div>
+<div class="reading-bridge">
+<p>In Activity 2.2, you’ll take a vague request from your own professional context and transform it into a production prompt using these patterns. Then you’ll iterate on it, building the first entry in your Personal Prompt Library.</p></div>
+  </div>
+</div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2.2 -->
+  <h2 class="section-title"><span class="section-num">Section 2.2</span>The Anatomy of a Good Prompt</h2>
+
+  <p>Every effective prompt contains some combination of these components. You don't need all of them every time, but knowing what's available helps you diagnose why a prompt isn't working.</p>
+
+  <table class="comparison-table">
+    <thead><tr><th>Component</th><th>What It Does</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Role</strong></td><td>Who is AI acting as?</td><td>Expert designer, skeptical client, careful attorney</td></tr>
+      <tr><td><strong>Task</strong></td><td>What should AI produce?</td><td>Draft, analyze, brainstorm, critique</td></tr>
+      <tr><td><strong>Context</strong></td><td>Background AI needs</td><td>Audience, constraints, purpose</td></tr>
+      <tr><td><strong>Format</strong></td><td>Structure of output</td><td>Bullet points, paragraph, table, email</td></tr>
+      <tr><td><strong>Tone</strong></td><td>How should it sound?</td><td>Professional, casual, empathetic, direct</td></tr>
+      <tr><td><strong>Constraints</strong></td><td>What to avoid or include</td><td>Length limits, required elements</td></tr>
+      <tr><td><strong>Examples</strong></td><td>Show what good looks like</td><td>One example often clarifies more than 100 words</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout example">
+    <div class="callout-label">The Vague Request vs. The Production Prompt</div>
+    <div class="prompt-example"><span class="prompt-label">Vague request</span>"Write an email to a client."</div>
+    <div class="prompt-example"><span class="prompt-label">Production prompt</span>"You are a client-focused designer. Write an email to a long-term client (Sarah, CEO of a startup) explaining that her website project will be delayed by two weeks due to a contractor issue. She's launching in 6 weeks and is already anxious about timing. Use a warm, professional tone that maintains trust. Format as a standard email with subject line. Keep it under 200 words and offer a specific solution, not just an apology. Here's an example of my usual tone with her: [paste previous email]."</div>
+    <p>The second prompt produces dramatically better output because it gives AI everything it needs to match your intent.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2.3 -->
+  <h2 class="section-title"><span class="section-num">Section 2.3</span>Role-Based Prompting</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">Getting Multiple Perspectives with Role-Based Prompting</div>
+      <div class="sc-meta">10 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>You're stuck in your own perspective. Role-based prompting lets you get instant feedback from perspectives you don't have access to — a skeptical investor, a confused customer, a demanding client, a regulatory expert.</p>
+
+  <div class="callout tip">
+    <div class="callout-label">The Power of Extremes</div>
+    <p>Don't just say "critique this." Say <strong>"Be the MOST SKEPTICAL person possible and find 25 criticisms of this idea."</strong> Giving AI permission to be extreme produces far more useful output than polite, balanced responses.</p>
+  </div>
+
+  <p>Examples by role — adapt the pattern to your own work:</p>
+
+  <table class="comparison-table">
+    <thead><tr><th>Your Role</th><th>Prompt Pattern</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Designer</strong></td><td>"Act as a difficult client and critique this design. Focus on: brand alignment, usability concerns, budget complaints."</td></tr>
+      <tr><td><strong>Attorney</strong></td><td>"Act as opposing counsel and challenge my argument. Identify: logical weaknesses, missing precedents, alternative interpretations."</td></tr>
+      <tr><td><strong>Teacher</strong></td><td>"Act as a struggling student and tell me what's confusing about this lesson."</td></tr>
+      <tr><td><strong>Admin</strong></td><td>"Act as each executive I support (CEO, CFO, COO) and prioritize these 10 tasks from their perspective."</td></tr>
+      <tr><td><strong>Executive</strong></td><td>"Act as a skeptical board member and question this strategy."</td></tr>
+    </tbody>
+  </table>
+
+  <div class="reading-block">
+    <div class="reading-icon">📖</div>
+    <div class="reading-info">
+      <div class="r-title">Role-Based Prompting Patterns</div>
+      <div class="r-meta">12 min read</div>
+    </div>
+    <span class="reading-planned-badge">Planned</span>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2.4 -->
+  <h2 class="section-title"><span class="section-num">Section 2.4</span>The "Interview Me" Technique</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">Let AI Interview YOU for Better Clarity</div>
+      <div class="sc-meta">8 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>Sometimes you don't know how to describe what you need. The old approach: spend 30 minutes writing the perfect prompt, get frustrated, give up. The new approach: <strong>let AI interview you</strong> to figure out what you actually need.</p>
+
+  <div class="callout key-concept">
+    <div class="callout-label">The Exact Prompt</div>
+    <div class="prompt-example">"I need to [describe your task]. Before you start, interview me. Ask me the questions you'd need answered to produce excellent output. Ask them one at a time."</div>
+  </div>
+
+  <div class="callout example">
+    <div class="callout-label">Example in Action</div>
+    <p><strong>User:</strong> "I spend too much time responding to parent emails as a high school teacher. Interview me until you have enough context to help me."</p>
+    <p><strong>AI asks:</strong> What types of parent emails take the most time? How many per week? What makes them time-consuming — volume, complexity, or emotional labor? Are there patterns in timing? What's your current process?</p>
+    <p><strong>The real problem emerges:</strong> It's not the volume — it's the anxiety about responding to emotionally charged grade emails within a 24-hour policy window.</p>
+    <p><strong>AI reframes:</strong> "Your problem isn't about speed — it's about having a structured approach to emotionally-sensitive grade conversations within your policy timeframe."</p>
+    <p>The Interview Me prompt discovered the <em>real</em> problem vs. the <em>stated</em> problem. This prevents you from building a fast solution to the wrong problem.</p>
+  </div>
+
+  <div class="reading-block">
+    <div class="reading-icon">📖</div>
+    <div class="reading-info">
+      <div class="r-title">Meta-Prompting: Teaching AI to Ask Better Questions</div>
+      <div class="r-meta">10 min read</div>
+      <div class="r-desc">Attribution: "Interview Me" meta-prompt attributed to Parth Patil, via Reid Hoffman's <em>Possible</em> podcast.</div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2.5 -->
+  <h2 class="section-title"><span class="section-num">Section 2.5</span>Translating Professional Tasks into Prompts</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">Translating Professional Tasks into Effective Prompts</div>
+      <div class="sc-meta">10 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>The examples below show the difference between a vague first attempt and a production-ready prompt for different professional contexts. These are examples to illustrate the pattern — your prompts should address your own real tasks.</p>
+
+  <div class="callout example" style="margin-bottom: 0.75rem;">
+    <div class="callout-label">Designer</div>
+    <div class="prompt-example"><span class="prompt-label">Vague</span>"Give me design ideas."</div>
+    <div class="prompt-example"><span class="prompt-label">Production</span>"You are an experienced brand designer. Generate 5 design concepts for [specific project] targeting [audience]. For each concept, include: visual direction, color palette rationale, why it fits the brief. Format as a client-ready presentation."</div>
+  </div>
+
+  <div class="callout example" style="margin-bottom: 0.75rem;">
+    <div class="callout-label">Attorney</div>
+    <div class="prompt-example"><span class="prompt-label">Vague</span>"Review this contract."</div>
+    <div class="prompt-example"><span class="prompt-label">Production</span>"You are an experienced contract attorney. Review this [contract type] for [client type]. Flag: non-standard clauses, risk exposure, missing protections. Explain each issue in plain language for client communication. Suggest specific revisions."</div>
+  </div>
+
+  <div class="callout example">
+    <div class="callout-label">Executive</div>
+    <div class="prompt-example"><span class="prompt-label">Vague</span>"Summarize this data."</div>
+    <div class="prompt-example"><span class="prompt-label">Production</span>"You are a management consultant preparing a board presentation. Analyze this data: [describe]. Create: executive summary (3 key insights), supporting evidence, strategic recommendations. Format for a 10-minute board presentation."</div>
+  </div>
+
+  <div class="reading-block">
+    <div class="reading-icon">📖</div>
+    <div class="reading-info">
+      <div class="r-title">Professional Prompt Patterns by Domain</div>
+      <div class="r-meta">8 min read</div>
+    </div>
+    <span class="reading-planned-badge">Planned</span>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2.6 -->
+  <h2 class="section-title"><span class="section-num">Section 2.6</span>Context Management for Tool Switching</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">Maintaining Continuity When You Hit Usage Limits</div>
+      <div class="sc-meta">8 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>Here's a reality most AI courses ignore: <strong>you'll hit usage limits.</strong> You're deep into a project in Claude, you run out of messages, and now you need to switch to ChatGPT. The new AI has no idea what you've been working on.</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h4>The Executive Summary Handoff</h4>
+        <p>Before switching tools, ask your current AI: "Summarize our conversation so far in a format I can paste into a new AI tool to continue this work. Include: the problem we're solving, decisions we've made, where we left off, and what's next."</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h4>The Prompt Snapshot</h4>
+        <p>If iterating on a specific prompt, save your current best version along with notes on what you've tried. Paste into the new tool with: "I'm working on refining this prompt. Here's my current version and what I've tried so far."</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h4>The Fresh Start</h4>
+        <p>Sometimes switching tools is an opportunity. If your conversation has gotten tangled, use the switch as a chance to distill what you've learned into a single, better prompt.</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2.7 -->
+  <h2 class="section-title"><span class="section-num">Section 2.7</span>Build Your Personal Prompt Library</h2>
+
+  <div class="activity">
+    <div class="activity-header">
+      <span class="activity-badge">Activity</span>
+      <span class="activity-title">Personal Prompt Library (8 Prompts)</span>
+    </div>
+
+    <h3>The Process for Each Prompt</h3>
+    <ol>
+      <li><strong>Start with the vague request.</strong> Type the quick, lazy version you'd normally ask.</li>
+      <li><strong>Run it and review.</strong> What's wrong? What did AI assume incorrectly?</li>
+      <li><strong>Diagnose the gap.</strong> Which components are missing? (Role? Context? Format?)</li>
+      <li><strong>Iterate 2–3 times.</strong> Add missing components one at a time. Watch how each changes the output.</li>
+      <li><strong>Save the final version.</strong> This goes into your library.</li>
+    </ol>
+
+    <h3>Your 8 Prompts</h3>
+    <p style="font-size: 0.92rem;">Build at least 8 prompts across these categories (adapt to what you actually do at work):</p>
+    <ol style="font-size: 0.9rem;">
+      <li><strong>Communication:</strong> An email, memo, or message you write regularly</li>
+      <li><strong>Analysis:</strong> Something you need to review, evaluate, or assess</li>
+      <li><strong>Creative:</strong> Brainstorming, ideation, or content creation</li>
+      <li><strong>Research:</strong> Finding info, synthesizing sources, fact-checking</li>
+      <li><strong>Role-based:</strong> Getting a specific stakeholder perspective (from 2.3)</li>
+      <li><strong>Interview Me:</strong> Clarifying a fuzzy problem (from 2.4)</li>
+      <li colspan="2"><strong>Two more of your choice:</strong> Whatever tasks you do most often</li>
+    </ol>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- DELIVERABLES -->
+  <div class="deliverable">
+    <h3>Module 2 Deliverable</h3>
+    <div class="deliverable-item">
+      <span class="deliverable-grade grade-deep">Deep Grade</span>
+      <div class="deliverable-desc"><strong>Part A:</strong> Flagship Prompt Evolution — Show one prompt's journey from vague request through 3–4 iterations to production-ready, with annotations on what you changed and why.</div>
+    </div>
+    <div class="deliverable-item">
+      <span class="deliverable-grade grade-complete">Complete/Incomplete</span>
+      <div class="deliverable-desc"><strong>Part B:</strong> 7 additional refined prompts in your Personal Prompt Library</div>
+    </div>
+    <div class="deliverable-item">
+      <span class="deliverable-grade grade-complete">Complete/Incomplete</span>
+      <div class="deliverable-desc"><strong>Part C:</strong> Interview Me conversation (shared via chat link)</div>
+    </div>
+    <div class="deliverable-item">
+      <span class="deliverable-grade grade-complete">Complete/Incomplete</span>
+      <div class="deliverable-desc"><strong>Part D:</strong> Iteration Debrief (2–3 sentences)</div>
+    </div>
+  </div>
+
+  <!-- WHAT'S NEXT -->
+  <div class="whats-next">
+    <h3>What's Next: Module 3 Preview</h3>
+    <p style="font-size: 0.92rem; color: var(--gray-600); margin-bottom: 0.75rem;">In Module 3, you'll take everything you've learned and build a complete, multi-step AI workflow for your Day 1 Blueprint challenge:</p>
+    <ul>
+      <li>Use multiple AI models in the same workflow, each handling what it does best</li>
+      <li>Design workflows with human checkpoints at the right moments</li>
+      <li>Manage workflow complexity with progressive disclosure</li>
+      <li>Decide what to delegate to AI and what to keep under human control</li>
+    </ul>
+    <p style="font-size: 0.92rem; color: var(--gray-600); margin-top: 0.75rem;">Bring your Personal Prompt Library and your Interview Me conversation. Both feed directly into your Module 3 workflow build.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-brand">
+      <img src="assets/ewu-horizontal-logo.png" alt="Eastern Washington University" class="site-footer-logo">
+      <div>
+        <div class="site-footer-pce-mark">
+          <span class="site-footer-pce-badge">PCE</span>
+          <span class="site-footer-pce-text">Professional &amp; Continuing Education</span>
+        </div>
+        <h2>AI for Professional Work</h2>
+        <p>A five-week certificate focused on applied AI workflows, evaluation, governance, and sustained professional practice for working adults.</p>
+      </div>
+    </div>
+    <div class="site-footer-links">
+      <a href="index.html">Course Home</a>
+      <a href="module0.html">Pre-Flight</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="module4.html">Module 4</a>
+      <a href="module5.html">Module 5</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

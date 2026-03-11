@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 4: Validate Your Workflow — AI for Professional Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="course-page">
+
+<nav class="top-nav">
+  <div class="top-nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/ewu-eagle-black-red.png" alt="EWU Professional and Continuing Education" class="brand-mark">
+      <span class="brand-lockup-text">
+        <span class="brand-lockup-top">Professional &amp; Continuing Education</span>
+        <span class="brand-lockup-bottom">Eastern Washington University</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="module0.html">Pre-Flight</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="module4.html" class="active">Module 4</a>
+      <a href="module5.html">Module 5</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page">
+
+  <div class="module-hero">
+    <div class="module-tag">Module 4 · Week 4</div>
+    <h1>Validate Your Workflow</h1>
+    <div class="subtitle">Governance Through Strategic Lenses</div>
+    <div class="meta">
+      <span><strong>Time:</strong> 4–5 hours</span>
+      <span><strong>Format:</strong> ~35 min screencasts + 3–4 hrs evaluation</span>
+    </div>
+  </div>
+
+  <p>You built a working workflow in Module 3. This week, you're going to pressure-test it. Not by asking "does it work?" — you already know it works. Instead, you'll ask harder questions: <strong>Is it safe? Is it reliable? Could someone else use it? Would your organization approve it? Can it scale?</strong></p>
+  <p>Governance sounds abstract until you realize it's just <strong>structured quality control</strong>. You already do this in your professional work — you review proposals before they go to clients, you check numbers before they go to leadership. This module gives you a framework for doing the same thing with AI workflows.</p>
+
+  <div class="outcomes">
+    <h3>What You'll Be Able to Do After This Module</h3>
+    <ul>
+      <li>Optimize what information you feed AI for better, more reliable output (context engineering)</li>
+      <li>Run 5 universal governance checks on any AI workflow</li>
+      <li>Evaluate your workflow through four strategic lenses</li>
+      <li>Create an implementation plan for deploying your workflow</li>
+      <li>Articulate the risks, limitations, and safeguards of your AI workflow to leadership</li>
+    </ul>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4.1 -->
+  <h2 class="section-title"><span class="section-num">Section 4.1</span>Context Engineering</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">The Context Diet: Feeding AI the Right Information</div>
+      <div class="sc-meta">10 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>In Module 2 you learned prompt anatomy. Context engineering goes deeper — it's about <strong>systematically controlling what information enters your AI workflow at each stage</strong> to maximize output quality and minimize hallucination risk.</p>
+  <p>Think of it as a diet for your AI: too much information and it gets unfocused; too little and it guesses; the wrong kind and it produces confidently wrong output.</p>
+
+  <table class="comparison-table">
+    <thead><tr><th>Context Type</th><th>What It Is</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong style="color: var(--blue);">Essential</strong></td>
+        <td>Info AI <em>must</em> have. Without it, the result is wrong.</td>
+        <td>Always include. For contract review: the contract, jurisdiction, client type.</td>
+      </tr>
+      <tr>
+        <td><strong style="color: var(--green);">Helpful</strong></td>
+        <td>Improves quality but isn't strictly necessary.</td>
+        <td>Include when possible. Previous work, audience notes, style examples.</td>
+      </tr>
+      <tr>
+        <td><strong style="color: var(--amber);">Noise</strong></td>
+        <td>Doesn't help and may actively confuse.</td>
+        <td>Remove. Irrelevant background, contradictory instructions, excessive detail.</td>
+      </tr>
+      <tr>
+        <td><strong style="color: var(--red);">Dangerous</strong></td>
+        <td>Shouldn't be in AI at all.</td>
+        <td>Never include. Client SSNs, medical records, trade secrets, classified data.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout warning">
+    <div class="callout-label">The Compliance Test</div>
+    <p>Before including anything sensitive, ask: <strong>"Would my compliance officer be comfortable seeing this in an AI conversation log?"</strong> If the answer is no or maybe, find another way.</p>
+  </div>
+
+  <div class="reading-accordion" id="r-4-1">
+  <button class="reading-accordion-trigger" onclick="this.parentElement.classList.toggle('open')">
+    <div class="reading-icon">📖</div>
+    <div class="reading-info">
+      <div class="r-title">R-4.1: Context Engineering for Workflow Optimization</div>
+      <div class="r-meta">Read time: ~6 minutes</div>
+    </div>
+    <div class="expand-icon">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+  </button>
+  <div class="reading-accordion-body">
+    <div class="reading-section-title">Why This Matters at Work</div>
+<p>In Module 2 you learned prompt anatomy. In Module 3 you built a workflow. Now we go deeper: context engineering is about systematically controlling what information enters your AI workflow at each stage. It’s the difference between a prompt that works and a workflow that’s reliable.</p>
+<p>Think of it as a diet for your AI: too much information and it gets unfocused. Too little and it guesses. The wrong kind and it produces confidently wrong output. Getting the context right is often the single biggest lever for improving AI output quality.</p>
+<div class="reading-section-title">The Core Concept</div>
+<div class="reading-section-title">The Context Diet Framework</div>
+<p>For every AI step in your workflow, information falls into four categories:</p>
+<p><strong>Essential Context</strong>: Information AI must have to produce correct output. Without it, the result is wrong. For a contract review: the actual contract, jurisdiction, client type. For lesson planning: grade level, subject, state standards.</p>
+<p><strong>Helpful Context</strong>: Information that improves quality but isn’t strictly necessary. Previous similar work, audience notes, style examples, organizational templates. Including these moves output from “acceptable” to “professional.”</p>
+<p><strong>Noise</strong>: Information that doesn’t help and may actively confuse. Irrelevant background, contradictory instructions, excessive detail about things the AI doesn’t need for this specific step.</p>
+<p><strong>Dangerous Context</strong>: Information that shouldn’t be in AI at all. Client SSNs, medical records, trade secrets, classified data. Before including anything sensitive, ask: “Would my compliance officer be comfortable seeing this in an AI conversation log?”</p>
+<div class="reading-section-title">Context Engineering in Practice</div>
+<p>The audit process is straightforward: for each AI step in your workflow, list what information is currently going in, then categorize it. You’ll often find noise masquerading as helpful context, and dangerous context that slipped in because nobody thought to check.</p>
+<p>The most common optimization is removing noise. Professionals tend to over-explain to AI the same way they over-explain to a new colleague — providing background that’s interesting but irrelevant to the task at hand. Cutting the noise often improves output more than adding extra helpful context would.</p>
+<div class="reading-section-title">Quick Reference</div>
+<div class="reading-quick-ref">
+<p><strong>Essential:</strong> Must have — without it, output is wrong. Always include.</p>
+<p><strong>Helpful:</strong> Improves quality. Include when possible (examples, templates, audience notes).</p>
+<p><strong>Noise:</strong> Irrelevant background that confuses AI. Remove it.</p>
+<p><strong>Dangerous:</strong> Data that shouldn't touch AI at all (PII, trade secrets, medical records). Never include.</p>
+<p><strong>Most common fix:</strong> Remove noise. Professionals tend to over-explain to AI the same way they over-explain to a new colleague.</p>
+</div>
+<div class="reading-section-title">Bridge to Activity</div>
+<div class="reading-bridge">
+<p>In Activity 4.1, you’ll audit every AI step in your Module 3 workflow using this framework, categorizing the information that’s currently flowing in and deciding what to add, remove, or protect.</p></div>
+  </div>
+</div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4.2 -->
+  <h2 class="section-title"><span class="section-num">Section 4.2</span>The 5 Universal Governance Checks</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">Five Checks Every AI Workflow Must Pass</div>
+      <div class="sc-meta">8 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>Before you deploy any AI workflow, run it through these 5 checks. They apply to every industry, every role, every workflow. Think of them as a pre-flight inspection.</p>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h4>Bias Audit</h4>
+        <p><strong>Could this workflow produce unfair outcomes for different groups?</strong> Test by running your workflow with inputs representing different demographics, roles, or scenarios. Compare the outputs.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h4>Privacy Review</h4>
+        <p><strong>Does this workflow expose private or sensitive information to AI?</strong> Review your Context Diet audit. Are you sending anything in the "Dangerous Context" category? Can you anonymize or use synthetic data?</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h4>Transparency Check</h4>
+        <p><strong>Do the people affected by this workflow know AI is involved?</strong> In many industries, this is becoming legally required. For each output, ask: "Who sees this? Would they want to know?"</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <h4>Accuracy Validation</h4>
+        <p><strong>How do you know the output is correct?</strong> Any workflow producing factual claims must have a human verification step. Identify: who verifies, against what source, how often.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <h4>Sustainability Assessment</h4>
+        <p><strong>Will this workflow still work when AI models change?</strong> Identify which prompts rely on specific model behavior. If that behavior changed tomorrow, would your workflow break? What's your fallback?</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4.3 -->
+  <h2 class="section-title"><span class="section-num">Section 4.3</span>Strategic Evaluation Lenses</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">Four Lenses for Evaluating Your AI Workflow</div>
+      <div class="sc-meta">10 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>The Universal Governance Checks tell you whether your workflow is <strong>safe</strong>. These four strategic lenses tell you whether it's <strong>valuable</strong>. Choose the 1–2 lenses most relevant to your situation.</p>
+
+  <div class="callout key-concept" style="margin-bottom: 0.75rem;">
+    <div class="callout-label">Lens 1: Professional Viability</div>
+    <p><strong>Does this workflow work in practice, every day, under real conditions?</strong></p>
+    <p style="font-size: 0.9rem;">How long does the full workflow take — is that realistic for your daily schedule? What happens when the internet is slow, AI is down, or you hit a usage limit? Can you complete it in fragmented 15-minute blocks? What's the real cost?</p>
+  </div>
+
+  <div class="callout key-concept" style="margin-bottom: 0.75rem;">
+    <div class="callout-label">Lens 2: Scaling Potential</div>
+    <p><strong>Could this workflow work for a team, department, or organization — not just you?</strong></p>
+    <p style="font-size: 0.9rem;">Could a colleague follow your documentation and get similar results? What training would they need? What organizational permissions or approvals would be needed for team adoption?</p>
+  </div>
+
+  <div class="callout key-concept" style="margin-bottom: 0.75rem;">
+    <div class="callout-label">Lens 3: Strategic Value</div>
+    <p><strong>Does this workflow give you or your organization a competitive advantage?</strong></p>
+    <p style="font-size: 0.9rem;">What can you do now that you couldn't before — new capability, not just faster? If your competitor implemented the same workflow, would it threaten your position? Could this become a sellable service?</p>
+  </div>
+
+  <div class="callout key-concept">
+    <div class="callout-label">Lens 4: Learning Impact</div>
+    <p><strong>What did building this workflow teach you that you can apply elsewhere?</strong></p>
+    <p style="font-size: 0.9rem;">What AI capabilities did you discover? What assumptions were proven wrong? What transferable patterns could you apply to other workflows?</p>
+  </div>
+
+  <div class="reading-accordion" id="r-4-2">
+  <button class="reading-accordion-trigger" onclick="this.parentElement.classList.toggle('open')">
+    <div class="reading-icon">📖</div>
+    <div class="reading-info">
+      <div class="r-title">R-4.2: Evaluating AI Workflows: Governance &amp; Strategic Lenses</div>
+      <div class="r-meta">Read time: ~7 minutes</div>
+    </div>
+    <div class="expand-icon">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+  </button>
+  <div class="reading-accordion-body">
+    <div class="reading-section-title">Why This Matters at Work</div>
+<p>Your workflow works. You've tested it, you've refined it, and it produces useful output. But "works" and "ready to deploy" are different things. Before you bring an AI workflow into your professional practice, you need to answer harder questions: Is it safe? Is it fair? Could someone else use it? Would your organization approve it?</p>
+<p>Governance sounds like a compliance burden. It's not. It's the same structured quality control you already do in your professional work — reviewing proposals before they go to clients, checking numbers before they go to leadership, verifying information before you act on it. This reading gives you frameworks for doing that with AI workflows.</p>
+<div class="reading-section-title">The Core Concept</div>
+<div class="reading-section-title">Part 1: The 5 Universal Governance Checks</div>
+<p>These five checks apply to every AI workflow, regardless of industry or role. Run them before any workflow goes live.</p>
+<p><strong>1. Bias Audit:</strong> Could this workflow produce unfair outcomes for different groups? Test by running your workflow with inputs representing different demographics or scenarios and comparing the outputs.</p>
+<p><strong>2. Privacy Review:</strong> Does this workflow expose private or sensitive information to AI? Review your context diet audit — is anything in the "Dangerous Context" category still flowing in?</p>
+<p><strong>3. Transparency Check:</strong> Do the people affected by this workflow know AI is involved? In many industries, disclosure is becoming legally required. For each output, ask: who sees this, and would they want to know?</p>
+<p><strong>4. Accuracy Validation:</strong> How do you know the output is correct? Any workflow producing factual claims, data analysis, or professional recommendations must have a human verification step. Identify: who verifies, against what source, how often.</p>
+<p><strong>5. Sustainability Assessment:</strong> Will this workflow still work when AI models change? Identify which prompts rely on specific model behavior. If that behavior changed tomorrow, would your workflow break?</p>
+<div class="reading-section-title">Part 2: Strategic Evaluation Lenses</div>
+<p>The governance checks tell you whether your workflow is safe. The strategic lenses tell you whether it's worth deploying. Choose the 1–2 lenses most relevant to your situation.</p>
+<p><strong>Viability Lens:</strong> Can this workflow actually run in your real work environment? Consider: tool access, time requirements, skill level needed, organizational buy-in.</p>
+<p><strong>Scaling Lens:</strong> Could this workflow be used by others in your organization? What would need to change to make it teachable, repeatable, and maintainable by someone other than you?</p>
+<p><strong>Strategic Value Lens:</strong> Does this workflow deliver meaningful professional value? Measure in time saved, quality improved, new capabilities enabled, or competitive advantage gained.</p>
+<p><strong>Learning Impact Lens:</strong> What did building this workflow teach you that transfers to future AI work? The best workflows don't just solve one problem — they build your capacity to solve the next one.</p>
+<div class="reading-section-title">Quick Reference</div>
+<div class="reading-quick-ref">
+<p><strong>Pre-Deployment Checklist:</strong></p>
+<p>Bias Audit: Tested with diverse inputs? Outputs fair across groups?<br>
+Privacy Review: No dangerous context flowing in? Compliant with org policies?<br>
+Transparency: Disclosure provided where needed or required?<br>
+Accuracy: Verification step built in? Responsible person identified?<br>
+Sustainability: Model-dependent steps identified? Fallback plan exists?<br>
+Strategic Lens (pick 1–2): Viable? Scalable? Valuable? Educational?</p>
+</div>
+<div class="reading-section-title">Bridge to Activity</div>
+<div class="reading-bridge">
+<p>In Activities 4.2 and 4.3, you'll run all five governance checks on your workflow and then analyze it through 1–2 strategic lenses. This evaluation becomes the core of your Module 4 deliverable.</p></div>
+  </div>
+</div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4.4 -->
+  <h2 class="section-title"><span class="section-num">Section 4.4</span>Your Implementation Plan</h2>
+
+  <div class="screencast">
+    <div class="screencast-icon"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+    <div class="screencast-info">
+      <div class="sc-title">From Prototype to Practice: Making It Real</div>
+      <div class="sc-meta">7 minutes</div>
+    </div>
+    <span class="screencast-badge">To Create</span>
+  </div>
+
+  <p>You've built, tested, and validated your workflow. Now: <strong>what happens Monday morning?</strong></p>
+
+  <div class="activity">
+    <div class="activity-header">
+      <span class="activity-badge">Activity</span>
+      <span class="activity-title">Implementation Plan</span>
+    </div>
+    <p style="font-size: 0.92rem;">Your plan should answer:</p>
+    <ol style="font-size: 0.9rem;">
+      <li><strong>What exactly will you implement?</strong> The full workflow, a subset, or a simplified version?</li>
+      <li><strong>When will you start?</strong> This week? After approval? After a trial period?</li>
+      <li><strong>What approvals do you need?</strong> IT, management, compliance, legal? Or can you start independently?</li>
+      <li><strong>What's your measurement plan?</strong> How will you know if it's working? Time saved? Quality improved?</li>
+      <li><strong>What's your fallback?</strong> If the workflow fails or AI goes down, what's your manual backup?</li>
+      <li><strong>Who needs to know?</strong> Colleagues, clients, supervisors?</li>
+    </ol>
+  </div>
+
+  <div class="reading-block">
+    <div class="reading-icon">📖</div>
+    <div class="reading-info">
+      <div class="r-title">AI Governance for Working Professionals</div>
+      <div class="r-meta">15 min read</div>
+    </div>
+    <span class="reading-planned-badge">Planned</span>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- DELIVERABLES -->
+  <div class="deliverable">
+    <h3>Module 4 Deliverable</h3>
+    <div class="deliverable-item">
+      <span class="deliverable-grade grade-complete">Complete/Incomplete</span>
+      <div class="deliverable-desc"><strong>Part A:</strong> Context Diet audit + 5 Universal Governance Checks completed for your workflow</div>
+    </div>
+    <div class="deliverable-item">
+      <span class="deliverable-grade grade-deep">Deep Grade</span>
+      <div class="deliverable-desc"><strong>Part B:</strong> Strategic Lens Analysis (1–2 lenses) + Implementation Plan — written document OR 3–5 min Loom strategy pitch (video optional)</div>
+    </div>
+  </div>
+
+  <!-- WHAT'S NEXT -->
+  <div class="whats-next">
+    <h3>What's Next: Module 5 Preview</h3>
+    <p style="font-size: 0.92rem; color: var(--gray-600); margin-bottom: 0.75rem;">You've built, tested, and validated an AI workflow. In the final module, you'll focus on sustainability:</p>
+    <ul>
+      <li>Package your workflow as a shareable internal tool</li>
+      <li>Learn to detect and respond to workflow drift when models change</li>
+      <li>Navigate the "Secret Cyborg" problem — when to share your AI use</li>
+      <li>Build your continuous learning plan</li>
+      <li>Create your Sharing Wins case study — the artifact you take with you</li>
+    </ul>
+    <p style="font-size: 0.92rem; color: var(--gray-600); margin-top: 0.75rem;">Bring everything: your workflow, governance checks, implementation plan, and evaluation scores. Module 5 ties it all together.</p>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-brand">
+      <img src="assets/ewu-horizontal-logo.png" alt="Eastern Washington University" class="site-footer-logo">
+      <div>
+        <div class="site-footer-pce-mark">
+          <span class="site-footer-pce-badge">PCE</span>
+          <span class="site-footer-pce-text">Professional &amp; Continuing Education</span>
+        </div>
+        <h2>AI for Professional Work</h2>
+        <p>A five-week certificate focused on applied AI workflows, evaluation, governance, and sustained professional practice for working adults.</p>
+      </div>
+    </div>
+    <div class="site-footer-links">
+      <a href="index.html">Course Home</a>
+      <a href="module0.html">Pre-Flight</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="module4.html">Module 4</a>
+      <a href="module5.html">Module 5</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
